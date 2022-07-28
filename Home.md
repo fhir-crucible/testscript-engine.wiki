@@ -1,10 +1,61 @@
-Welcome to the testscript-engine wiki!
+# Welcome to the testscript-engine wiki!
 
 The purpose of the TestScript Engine is to support and encourage essential aspects of FHIR testing through the following features:
 
-General use engine to be implemented in various use cases
-Intake and execution of FHIR TestScript resources and output of TestReport resources that summarize the result of executing each TestScripts against a given endpoint or system
-Aligned with existing FHIR architecture
-Extensible to be integrated with key FHIR toolchains in the future (FHIR Shorthand, [TestScript Generator](https://github.com/fhir-crucible/testscript-generator), Synthea)
-Limitations
-TestScript Engine is in the early stages of development; it is neither functionally complete nor bug-free and we encourage contributions, feedback, and issue-opening from the community.
+* General use engine to be implemented in various use cases
+* Intake and execution of FHIR TestScript resources and output of TestReport resources that summarize the result of executing each TestScripts against a given endpoint or system
+* Aligned with existing FHIR architecture
+* Extensible to be integrated with key FHIR toolchains in the future (FHIR Shorthand, [TestScript Generator](https://github.com/fhir-crucible/testscript-generator), Synthea
+
+## Key Features
+
+### Environment
+* Run as command line application
+
+### TestScript
+* Support TestScript Resource as input
+* Validate TestScript instances before execution
+
+### Fixture
+* Use local FHIR Resource instances as fixtures
+* Support Auto-Create/Auto-Delete
+
+### Execution
+Pre-Processing
+* Evaluate if TestScript metadata "capabilities" are supported by server's conformance resource
+* Provide a comparison if the capabilities are not supported by the server
+* Create any fixtures that were marked 'autocreate' and SKIP if autocreate failed.
+
+Setup execution
+* Run against servers to set up pre-conditions on the server. Need to support Operation types below
+
+Test execution
+* Run against servers for real testing. Need to support Operation types below
+
+Assertion execution
+* Evaluate the client requests and server responses for conformance
+* Support all assertion types defined in the TestScript spec
+
+Teardown
+* Clean up (delete) fixtures created during the setup procedures
+
+Post-processing
+* Remove any fixtures that were marked 'autodelete'
+ 
+Multiple actors
+* Support multiple FHIR clients/servers (to be added)
+
+Operation type
+* read
+* vread
+* search
+* history
+* create
+* update
+* delete
+* transaction
+* conformance
+
+### Output
+* Export TestReport Resource as outcome in local environment
+* Calculate score
