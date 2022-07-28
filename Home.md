@@ -3,9 +3,10 @@
 The purpose of the TestScript Engine is to support and encourage essential aspects of FHIR testing through the following features:
 
 * General use engine to be implemented in various use cases
-* Intake and execution of FHIR TestScript resources and output of TestReport resources that summarize the result of executing each TestScripts against a given endpoint or system
+* Support end-to-end FHIR testing process (http://hl7.org/fhir/testing.html)
+* Intake and execution of FHIR [TestScript](http://hl7.org/fhir/testscript.html) resources and output of [TestReport](http://hl7.org/fhir/testreport.html) resources that summarize the result of executing each TestScripts against a given endpoint or system
 * Aligned with existing FHIR architecture
-* Extensible to be integrated with key FHIR toolchains in the future (FHIR Shorthand, [TestScript Generator](https://github.com/fhir-crucible/testscript-generator), Synthea
+* Extensible to be integrated with key FHIR toolchains in the future (FHIR Shorthand, [TestScript Generator](https://github.com/fhir-crucible/testscript-generator), Synthea)
 
 ## Key Features
 
