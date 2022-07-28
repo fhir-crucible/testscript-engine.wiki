@@ -26,7 +26,7 @@ The purpose of the TestScript Engine is to support and encourage essential aspec
 
 ### Execution
 Pre-Processing
-* Evaluate if TestScript metadata "capabilities" are supported by server's conformance resource
+* Evaluate if TestScript metadata "capabilities" are supported by server's conformance resource (to be added)
 * Provide a comparison if the capabilities are not supported by the server
 * Create any fixtures that were marked 'autocreate' and SKIP if autocreate failed.
 
@@ -49,7 +49,7 @@ Post-processing
 Multiple actors
 * Support multiple FHIR clients/servers (to be added)
 
-Operation type
+FHIR Operation type supported
 * read
 * vread
 * search
@@ -57,8 +57,8 @@ Operation type
 * create
 * update
 * delete
-* transaction
-* conformance
+* transaction (to be added)
+* conformance (to be added)
 
 ### Output
 * Export TestReport Resource as outcome in local environment
