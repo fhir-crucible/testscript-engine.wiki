@@ -8,6 +8,9 @@ The purpose of the TestScript Engine is to support and encourage essential aspec
 * Aligned with existing FHIR architecture
 * Extensible to be integrated with key FHIR toolchains in the future (FHIR Shorthand, [TestScript Generator](https://github.com/fhir-crucible/testscript-generator), Synthea)
 
+## Architecture
+
+
 ## Key Features
 
 ### Environment
