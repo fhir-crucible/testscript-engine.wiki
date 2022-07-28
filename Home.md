@@ -60,3 +60,11 @@ Operation type
 ### Output
 * Export TestReport Resource as outcome in local environment
 * Calculate score
+
+
+## Useful materials
+* Walonoski J, Scanlon R, Dowling C, Hyland M, Ettema R, Posnack S
+Validation and Testing of Fast Healthcare Interoperability Resources Standards Compliance: Data Analysis
+JMIR Med Inform 2018;6(4):e10870
+URL: https://medinform.jmir.org/2018/4/e10870
+DOI: 10.2196/10870
